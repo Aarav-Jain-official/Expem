@@ -1,0 +1,10 @@
+.env
+.vs/
+bin/
+obj/
+node_modules/
+dist/
+build/
+.env
+expemback/.env
+expem/.env
