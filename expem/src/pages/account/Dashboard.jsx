@@ -77,7 +77,7 @@ const Dashboard = () => {
 
     try {
       // Fetch dashboard data
-      const dashboardPromise = fetch('http://localhost:8000/api/v1/users/dashboard', {
+      const dashboardPromise = fetch('https://expem.onrender.com/v1/users/dashboard', {
         headers: {
           'Authorization': `Bearer ${authToken}`,
           'Content-Type': 'application/json'
@@ -85,7 +85,7 @@ const Dashboard = () => {
       });
 
       // Fetch live portfolio data
-      const portfolioPromise = fetch('http://localhost:8000/api/v1/users/investments/', {
+      const portfolioPromise = fetch('https://expem.onrender.com/v1/users/investments/', {
         headers: {
           'Authorization': `Bearer ${authToken}`,
           'Content-Type': 'application/json'
@@ -93,7 +93,7 @@ const Dashboard = () => {
       });
 
       // Fetch live market data
-      const marketPromise = fetch('http://localhost:8000/api/v1/users/investments/market', {
+      const marketPromise = fetch('https://expem.onrender.com/v1/users/investments/market', {
         headers: {
           'Authorization': `Bearer ${authToken}`,
           'Content-Type': 'application/json'

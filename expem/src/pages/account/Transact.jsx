@@ -22,7 +22,7 @@ const TransactionManager = () => {
   const { authToken, isAuthenticated, logout } = useAuth();
   const navigate = useNavigate();
 
-  const API_BASE_URL = 'http://localhost:8000/api/v1/users/transact';
+  const API_BASE_URL = 'https://expem.onrender.com/v1/users/transact';
 
   const EARNINGS_CATEGORIES = ['salary', 'investment return', 'bonus', 'other'];
   const EXPENSE_CATEGORIES = ['food', 'transportation', 'utilities', 'entertainment', 'shopping', 'healthcare', 'other'];

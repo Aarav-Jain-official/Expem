@@ -14,7 +14,7 @@ const Register = () => {
   const [showPassword, setShowPassword] = useState(false);
 
   const navigate = useNavigate();
-  const API_BASE_URL = 'http://localhost:8000/api';
+  const API_BASE_URL = 'https://expem.onrender.com/';
 
   const handleChange = (e) => {
     const { name, value } = e.target;
