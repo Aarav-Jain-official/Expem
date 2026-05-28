@@ -1,7 +1,7 @@
 // src/App.jsx
 import React, { useState, useMemo, useCallback } from 'react';
 import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-dom';
-import Login from './pages/auth/login';
+import Login from './pages/auth/Login';
 import ExpemLandingPage from './components/ui/shape-landing-hero';
 import Register from './pages/auth/Register';
 import Dashboard from './pages/account/Dashboard';
