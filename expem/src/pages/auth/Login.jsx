@@ -16,7 +16,7 @@ const Login = () => {
   const { login, isAuthenticated } = useAuth();
   const navigate = useNavigate();
 
-  const API_BASE_URL = 'https://expem.onrender.com/';
+  const API_BASE_URL = 'https://expem.onrender.com/api';
 
   // Check if user is already logged in
   useEffect(() => {
